@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <title>Reservation</title>
+    <link rel="stylesheet" href="reservation.css">
+</head>
+<body>
+     <div class="box">
+        <form id="reservationForm">
+            <div class="reservation">
+                <h2>Réservez votre expérience</h2>
+
+                <label>Nom</label>
+                <input type="text" id="nom" placeholder="Votre nom" required><br>
+
+                <label>Prénom</label>
+                <input type="text" id="prenom" placeholder="Votre prénom" required><br>
+
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Votre email" required><br>
+
+                <label>Téléphone</label>
+                <input type="tel" id="tel" placeholder="06XXXXXXXX" required><br>
+
+                <label>Date Que vous-Souhaitez </label>
+                <input type="date" id="date" required><br>
+
+                <label>Horaire souhaité</label>
+                <input type="time" id="heure" required><br>
+
+                <label>Nombre de personnes</label>
+                <input type="number" id="personnes" min="1" max="20" value="1" required><br>
+
+                <div class="checkbox-group">
+                    <label>Choisissez votre activité</label>
+                    <div class="activityitems">
+                        <input type="checkbox" name="activite" value="Visite Bahia Palace">
+                        <label>Visite Bahia Palace</label>
+                    </div>
+                    <div class="activityitems">
+                        <input type="checkbox" name="activite" value="Hammam & Massage">
+                        <label>Hammam & Massage</label>
+                    </div>
+                    <div class="activityitems">
+                        <input type="checkbox" name="activite" value="Désert d’Agafay">
+                        <label>Désert d’Agafay</label>
+                    </div>
+                    <div class="activityitems">
+                        <input type="checkbox" name="activite" value="Vallée de l’Ourika">
+                        <label>Vallée de l’Ourika</label>
+                    </div>
+                    <div class="activityitems">
+                        <input type="checkbox" name="activite" value="Jardin Majorelle">
+                        <label>Jardin Majorelle</label>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <button>Envoyer la réservation</button>
+        </form>
+    </div>
+     <footer>
+        <p>Tél:0522 45 67 89  |    Instagram:MarrakechTravel Agency</p>
+        
+    </footer>
+</body>
+</html>

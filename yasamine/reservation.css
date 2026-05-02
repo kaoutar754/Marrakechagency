@@ -1,0 +1,106 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background-image: url(marrakech1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    
+}
+
+.box {
+    width: 90%;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.705); 
+    border-radius: 20px;
+    border: solid rgba(255, 255, 255, 0.3);
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    color: #433100;
+    margin-bottom:30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 8px;
+    font-weight: bold;
+    color: #23303e;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border:  1px solid ;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input:focus, textarea:focus {
+    outline-color: #ef8767;
+    
+}
+
+.checkbox-group {
+    background: rgba(255, 160, 0, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.activityitems {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.activityitems input {
+    width: auto;
+    margin: 0;
+    cursor: pointer;
+}
+
+.activityitems label {
+    font-weight: normal;
+    margin: 0;
+    cursor: pointer;
+}
+
+
+
+button {
+    width: 100%;
+    padding: 20px;
+    margin-top: 15px;
+    background: #FF5722;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+   
+}
+
+button:hover {
+    background: #BF360C;
+     transition:0.8s;
+}
+
+@media (max-width: 768px) {
+    .box {
+        width: 95%;
+        padding: 20px;
+    }
+    
+    button {
+        padding: 12px;
+    }
+}
